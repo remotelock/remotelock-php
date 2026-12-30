@@ -1,0 +1,9 @@
+{
+    "name": "remotelock/remotelock",
+    "description": "RemoteLock's PHP SDK. Not released yet: don't install this.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://connect.remotelock.com/api/docs",
+    "authors": [{ "name": "RemoteLock" }],
+    "require": { "php": ">=8.1" }
+}
